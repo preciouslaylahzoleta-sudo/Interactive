@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Photo Gallery</title>
+    <style>
+        #image {
+            width: 400px;
+            height: 300px;
+            border: 2px solid #333;
+            background-size: cover;
+            background-position: center;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        img {
+            width: 100px;
+            margin: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Interactive Photo Gallery</h1>
+
+    <div id="image">
+        Hover over an image below to display here.
+    </div>
+
+    <img src="https://via.placeholder.com/150/FF0000/FFFFFF?text=Sunset" alt="Beautiful Sunset"
+        onmouseover="upDate(this)" onmouseout="undo()">
+
+    <img src="https://via.placeholder.com/150/00FF00/FFFFFF?text=Mountain" alt="Majestic Mountain"
+        onmouseover="upDate(this)" onmouseout="undo()">
+
+    <img src="https://via.placeholder.com/150/0000FF/FFFFFF?text=Ocean" alt="Calm Ocean" onmouseover="upDate(this)"
+        onmouseout="undo()">
+
+    <script src="index.js"></script>
+</body>
+
+</html>
